@@ -1,0 +1,10 @@
+{
+    "cSpell.words": [
+        "agentscope",
+        "DASHSCOPE",
+        "fastapi",
+        "qwen"
+    ],
+    "editor.quickSuggestions": "on",
+    "python.analysis.typeCheckingMode": "strict",
+}
